@@ -1,0 +1,27 @@
+TITLE = "Left1000 v39 foreland dispersion source test quick250"
+OUTFILE = "output/stacked_left1000_v39_foreland_dispersion_quick250/cycles/cycle_01/dispersion_out.kvl"
+SED_DIAMETERS = 1 0.1 0.01 0.001
+CELLSIDE = 100
+INCLUDE = "input/maps/early_wedge_diverse/top_left1000_v39_foreland_dispersion.kvl"
+SED1 = 0.25
+SED2 = 0.25
+SED3 = 0.25
+SED4 = 0.25
+STEP_DURATION = 10
+STEP_COUNT = 250
+INCLUDE = "input/curves/sealevel_left1000_v39_foreland_slowrise.kvl"
+
+DISP_FACTOR = 0.300
+INCLUDE = "input/curves/dispersion_curve_left1000_v39_foreland.kvl"
+
+GROWTH_FACTOR = 0.0005
+GROWTH_SED_ID = 1
+GROWTH_FACTOR = 0.0010
+GROWTH_SED_ID = 2
+GROWTH_FACTOR = 0.0020
+GROWTH_SED_ID = 3
+GROWTH_FACTOR = 0.0030
+GROWTH_SED_ID = 4
+
+TECT_FACTOR = -0.080
+INCLUDE = "input/maps/early_wedge_diverse/tect_left1000_v39_foreland_basin.kvl"

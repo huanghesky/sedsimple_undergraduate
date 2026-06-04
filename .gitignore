@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Generated data and model outputs
+output/
+demo_runs/
+data/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Large binary arrays
+*.dat
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
